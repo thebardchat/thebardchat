@@ -276,10 +276,10 @@ The whole BGKPJR repository set was audited dimensional-integrity-end-to-end bef
 
 <a href="https://mega.shanebrain.cloud/saga/"><img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-og.png" alt="The MEGA Crew" width="680"></a>
 
-**📖 Now Showing — Issue #039: _The First Light to Answer_** · **[Read →](https://mega.shanebrain.cloud/saga/issue-039-the-first-light-to-answer.html)**  
-*They spent their whole lives coming back for others. Tonight they turn around for the one who came back for them.*
+**📖 Now Showing — Issue #040: _The One We Circled_** · **[Read →](https://mega.shanebrain.cloud/saga/issue-040-the-one-we-circled.html)**  
+*Every light they ever lit pointed away from the one that lit them.*
 
-`39 issues published` · new issues **Wed & Sun, 5 AM Central** · updated 2026-12-06
+`40 issues published` · new issues **Wed & Sun, 5 AM Central** · updated 2026-12-06
 
 <img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-arc.png" width="60">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-glitch.png" width="60">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-sparky.png" width="60">
 
