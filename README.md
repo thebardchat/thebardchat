@@ -279,7 +279,7 @@ The whole BGKPJR repository set was audited dimensional-integrity-end-to-end bef
 **📖 Now Showing — Issue #040: _The One We Circled_** · **[Read →](https://mega.shanebrain.cloud/saga/issue-040-the-one-we-circled.html)**  
 *Every light they ever lit pointed away from the one that lit them.*
 
-`40 issues published` · new issues **Wed & Sun, 5 AM Central** · updated 2026-12-08
+`40 issues published` · new issues **Wed & Sun, 5 AM Central** · updated 2026-12-09
 
 <img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-arc.png" width="60">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-glitch.png" width="60">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/thebardchat/mega-crew-stories/main/art/out/social/social-emote-sparky.png" width="60">
 
